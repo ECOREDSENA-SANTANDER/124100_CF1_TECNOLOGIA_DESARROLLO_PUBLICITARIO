@@ -19,7 +19,12 @@
     #t_3_1.titulo-segundo.color-secundario(data-aos="zoom-in-left")
       h2  3.1 Tipos de investigación
     p.mb-5 La investigación se puede clasificar en varios tipos según diferentes criterios, como el propósito, la naturaleza de los datos, la metodología empleada, o el enfoque del estudio. A continuación, se expone el siguiente video en donde encontrará de forma  resumida los principales tipos de investigación:
-    .row.justify-content-center(data-aos="zoom-in-left")
+    figure.mb-5(data-aos="zoom-in-left")
+      .video
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/tggEf8TUYn4?si=diIoEyUpk5SmBXCG" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+      figcaption Video. Tipos de investigación
+
+    // .row.justify-content-center(data-aos="zoom-in-left")
       .col-sm-12.col-lg-10
         .tarjeta.color-secundario.p-3.mb-5
           .row.justify-content-around.align-items-center
@@ -42,21 +47,21 @@
           .tarjeta.bg3.w-100
             .p-4
               h2.text-center.mt-5.mb-4 Exploratoria
-              p.text-center.mb-5  La investigación exploratoria se emplea principalmente para recabar datos sobre temas poco documentados. Dado su carácter preliminar, esta investigación suele ser más informal y sirve como una fase inicial de recolección de información.
+              p.text-center.mb-0  La investigación exploratoria se emplea principalmente para recabar datos sobre temas poco documentados. Dado su carácter preliminar, esta investigación suele ser más informal y sirve como una fase inicial de recolección de información.
       .col-sm-12.col-lg-4.mb-cus
         .tarjeta-avatar.h-card-2
           img(src='@/assets/curso/temas/tema3/img4.svg')
           .tarjeta.bg3.w-100
             .p-4
               h2.text-center.mt-5.mb-4 Descriptiva
-              p.text-center.mb-5 Trata un tema especial en un momento determinado o en un lapso específico; como su nombre lo indica, describe aspectos en relación con variables del mercado.
+              p.text-center.mb-0 Trata un tema especial en un momento determinado o en un lapso específico; como su nombre lo indica, describe aspectos en relación con variables del mercado.
       .col-sm-12.col-lg-4.mb-cus
         .tarjeta-avatar.h-card-2
           img(src='@/assets/curso/temas/tema3/img5.svg')
           .tarjeta.bg3.w-100
             .p-4
               h2.text-center.mt-5.mb-4 Casual
-              p.text-center.mb-5 Es una investigación experimental, analiza causas específicas de un caso en particular; por ejemplo, las razones del bajo nivel en ventas de un producto.
+              p.text-center.mb-0 Es una investigación experimental, analiza causas específicas de un caso en particular; por ejemplo, las razones del bajo nivel en ventas de un producto.
 
     .row.justify-content-center.align-items-center.mb-0(data-aos="zoom-in-left")
       .col-sm-12.col-lg-12.bg1.p-4
@@ -76,7 +81,13 @@
     Separador
     #t_3_2.titulo-segundo.color-secundario(data-aos="zoom-in-left")
       h2  3.2 Fuentes de información
-    .row.justify-content-center(data-aos="zoom-in-left")
+    p Las fuentes de información son esenciales para cualquier tipo de investigación, estudio o consulta general. Se clasifican principalmente en tres categorías basadas en su originalidad, especificidad y confiabilidad. Aquí se  describe cada tipo de fuentes de información:
+    figure.mb-5(data-aos="zoom-in-left")
+      .video
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/e_T-WWyXUbE?si=Zhs6EYrEdcpHzOPz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+      figcaption Video. Fuentes de Información - Parte I
+
+    //.row.justify-content-center(data-aos="zoom-in-left")
       .col-sm-12.col-lg-10
         .tarjeta.color-secundario.p-3.mb-5
           .row.justify-content-around.align-items-center
@@ -113,7 +124,12 @@
         h2.mt-5 Fuentes terciarias
         p Son compilaciones y resúmenes de fuentes primarias y secundarias. Proporcionan información consolidada y de fácil acceso, y suelen ser el punto de partida para la investigación preliminar.
 
-    .row.justify-content-center.mb-5(data-aos="zoom-in-left")
+    figure.mb-5(data-aos="zoom-in-left")
+      .video
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/kHaL5F-GF0E?si=qjTgIw25jX8ShJqm" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+      figcaption Video. Fuentes de información parte II
+
+    //.row.justify-content-center.mb-5(data-aos="zoom-in-left")
       .col-sm-12.col-lg-10
         .tarjeta.color-secundario.p-3.mb-5
           .row.justify-content-around.align-items-center
@@ -204,8 +220,17 @@
               img(src='@/assets/curso/temas/tema3/img16.svg')
         h2.mt-5.text-white Información cuantitativa
         p.text-white Consiste en datos que pueden ser medidos y representados numéricamente. Este tipo de información es clave en estudios que requieren precisión y análisis estadístico.
+    
+    
+    figure.mb-5(data-aos="zoom-in-left")
+      .video
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/LwhTkn2ItNA?si=S6zhpXD38bMa9NCp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+      figcaption Video. Técnicas de recolección de información parte I
 
-    .row.justify-content-center.mb-0(data-aos="zoom-in-left")
+
+
+
+    //.row.justify-content-center.mb-0(data-aos="zoom-in-left")
       .col-sm-12.col-lg-10
         .tarjeta.color-secundario.p-3.mb-5
           .row.justify-content-around.align-items-center
@@ -292,8 +317,18 @@
           .tarjeta.bg6.text-center.p-4(x="87%" y="89%" numero="+")
             .h5.mb-2 #[b Técnicas de expresión:] 
             p.mb-0 En esta técnica, el investigado se expresa a través de un rol específico en una situación planteada, para luego realizar el respectivo análisis.
+    p Las técnicas creativas para recolectar información pueden ser particularmente útiles para involucrar a los participantes de manera más activa, explorar temas desde perspectivas novedosas y profundas. En el siguiente video se detallan algunas técnicas creativas que pueden ser empleadas en diversos campos, como la investigación de mercados, el diseño de productos, la educación y las ciencias sociales.
+    figure.mb-5(data-aos="zoom-in-left")
+      .video
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/-7xdSIYcjB8?si=XJzMm_1Ysyw4pQun" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+      figcaption Video. Técnicas de recolección de información - Parte II
 
-    .row.justify-content-center(data-aos="zoom-in-left")
+
+
+
+
+
+    //.row.justify-content-center(data-aos="zoom-in-left")
       .col-sm-12.col-lg-10
         .tarjeta.color-secundario.p-3.mb-5
           .row.justify-content-around.align-items-center
@@ -329,7 +364,7 @@
           .col-sm-12.col-lg-6.mb-0
             h4 Cuento de hadas
             p Consiste en comenzar una historia conocida, uno de los cuentos clásicos y pedir a los participantes que la adecuen cambiando elementos o situaciones para adaptarlas a determinado producto o servicio.
-      .bgimg2.bgimg2-fix-top.py-3.py-md-4(titulo="Observación")
+      .bgimg2.py-3.py-md-4(titulo="Observación")
         .row.align-items-center.justify-content-center.mb-0
           .col-sm-12.col-lg-4.d-none.d-lg-block
               img(src='@/assets/curso/temas/tema3/img28.png')
@@ -369,7 +404,16 @@
         .col-sm-12.col-lg-10
           p.mb-0.text-white.fw-bold El uso de las diferentes técnicas de recolección de datos depende del tipo de información que se requiera y de la calidad de la misma para la toma de decisiones y el desarrollo de estrategias efectivas de comercialización, promoción o posicionamiento.
     
-    .row.justify-content-center(data-aos="zoom-in-left")
+    
+    
+    p La investigación en línea se ha convertido en una herramienta esencial en muchos campos debido a su accesibilidad, velocidad y la amplia gama de datos que puede ofrecer. En el siguiente video encontrará algunas técnicas de investigación en línea eficaces.
+    p Estas técnicas permiten a los investigadores aprovechar las tecnologías digitales para recopilar, analizar y interpretar datos de formas que antes no eran posibles, abriendo nuevas posibilidades para la investigación.
+    figure.mb-5(data-aos="zoom-in-left")
+      .video
+        iframe(width="560" height="315" src="https://www.youtube.com/embed/Qtq75dOYHgY?si=FdnQ98ejh4iO5AtT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen)
+      figcaption Video. Técnicas de recolección de información - Parte III
+
+    //.row.justify-content-center(data-aos="zoom-in-left")
       .col-sm-12.col-lg-12.p-0
         .tarjeta.color-secundario.p-3.mb-5
           .row.justify-content-around.align-items-center
