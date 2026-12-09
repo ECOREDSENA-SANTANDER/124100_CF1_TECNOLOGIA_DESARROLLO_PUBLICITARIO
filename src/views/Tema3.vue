@@ -42,23 +42,23 @@
     p.mb-5(data-aos="zoom-in-left") Dentro de cada empresa existen datos e información específica del sector, por este motivo los métodos de recolección dependerán del tipo de investigación a realizar:
     .row.justify-content-center.align-items-center.mb-5(data-aos="zoom-in-left")
       .col-sm-12.col-lg-4.mb-cus
-        .tarjeta-avatar.h-card-2
+        .tarjeta-avatar
           img(src='@/assets/curso/temas/tema3/img3.svg')
-          .tarjeta.bg3.w-100
+          .tarjeta.bg3.h-card-2
             .p-4
               h2.text-center.mt-5.mb-4 Exploratoria
               p.text-center.mb-0  La investigación exploratoria se emplea principalmente para recabar datos sobre temas poco documentados. Dado su carácter preliminar, esta investigación suele ser más informal y sirve como una fase inicial de recolección de información.
       .col-sm-12.col-lg-4.mb-cus
-        .tarjeta-avatar.h-card-2
+        .tarjeta-avatar
           img(src='@/assets/curso/temas/tema3/img4.svg')
-          .tarjeta.bg3.w-100
+          .tarjeta.bg3.h-card-2
             .p-4
               h2.text-center.mt-5.mb-4 Descriptiva
               p.text-center.mb-0 Trata un tema especial en un momento determinado o en un lapso específico; como su nombre lo indica, describe aspectos en relación con variables del mercado.
       .col-sm-12.col-lg-4.mb-cus
-        .tarjeta-avatar.h-card-2
+        .tarjeta-avatar
           img(src='@/assets/curso/temas/tema3/img5.svg')
-          .tarjeta.bg3.w-100
+          .tarjeta.bg3.h-card-2
             .p-4
               h2.text-center.mt-5.mb-4 Casual
               p.text-center.mb-0 Es una investigación experimental, analiza causas específicas de un caso en particular; por ejemplo, las razones del bajo nivel en ventas de un producto.

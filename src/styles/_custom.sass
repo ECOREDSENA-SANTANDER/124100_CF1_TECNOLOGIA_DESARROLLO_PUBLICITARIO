@@ -52,6 +52,7 @@
 .bg3
   background-color: #AEE6E6
   border-radius: 15px
+  background-size: cover
 .bg4
   background-color: #EFFAF4
 .bg5
@@ -62,8 +63,10 @@
 .bg7
   background-color: #AEE6E6
   border-radius: 15px
+  background-size: cover
 .bg8
   background-color: #7D6EB2
+
 
 .bgimg1
   background-image: url('../assets/curso/temas/tema1/img2.svg');
@@ -86,14 +89,17 @@
   background-image: url('../assets/curso/temas/tema3/img10.svg');
   background-repeat: no-repeat
   background-position: center 
+  background-size: cover
 .bgimg6
   background-image: url('../assets/curso/temas/tema3/img11.svg');
   background-repeat: no-repeat
   background-position: center 
+  background-size: cover
 .bgimg7
   background-image: url('../assets/curso/temas/tema3/img12.svg');
   background-repeat: no-repeat
   background-position: center 
+  background-size: cover
 .bgimg8
   background-image: url('../assets/curso/temas/tema3/img14.svg');
   background-repeat: no-repeat
@@ -138,8 +144,12 @@
     background-color: #AEE6E6;
 .h-card
   height: 450px
-.h-card-2
-  height: 470px
+.bg7.px-1.py-3.h-card-3.mb-cus
+  min-height: 430px
+  max-height: 510px
+.tarjeta.bg3.h-card-2
+  min-height: 370px
+
 .h-card-img
   height: 120px
 .icon-card-cus
@@ -237,9 +247,7 @@
 .slyder-a__bullets__item 
     background-color: $color-acento-botones;
     opacity: 0.4
-@media screen and (max-width: $bp-max-lg)
- .h-card-2
-    height: 510px
+
 @media screen and (max-width: $bp-max-md)
   .bgimg1 
     background-repeat: initial;
@@ -260,7 +268,7 @@
     background-size: cover
   .bgimg6
     border-radius: 20px !important
-  .h-card, .h-card-2
+  .h-card
     height: auto
  
   

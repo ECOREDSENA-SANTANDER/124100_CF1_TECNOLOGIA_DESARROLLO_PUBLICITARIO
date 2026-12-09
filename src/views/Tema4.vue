@@ -132,28 +132,28 @@
     
     .row.justify-content-between.align-items-center.mb-5(data-aos="zoom-in-left")
       .col-sm-12.col-lg-3.justify-content-center.mx-0.px-2
-        .bg7.px-1.py-3.h-card.mb-cus
+        .bg7.px-1.py-3.h-card-3.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-6.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema4/img9.svg')
           .title-card.bg8.mx-2 Estrella
           p.mt-4.text-center.mx-2 Son productos que generan una alta rentabilidad para la empresa, el crecimiento de la industria o del mercado es alto y su participación es fuerte.
       .col-sm-12.col-lg-3.justify-content-center.mx-0.px-2
-        .bg7.px-1.py-3.h-card.mb-cus
+        .bg7.px-1.py-3.h-card-3.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-6.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema4/img10.svg')
           .title-card.bg8.mx-2 Incógnita
           p.mt-4.text-center.mx-2 También llamados interrogantes, son productos con un potencial alto; sin embargo, con niveles bajos en ventas debido a su leve participación en el mercado a pesar del crecimiento de la industria.
       .col-sm-12.col-lg-3.justify-content-center.mx-0.px-2
-        .bg7.px-1.py-3.h-card.mb-cus
+        .bg7.px-1.py-3.h-card-3.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-6.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema4/img11.svg')
           .title-card.bg8.mx-2 Vaca
           p.mt-4.text-center.mx-2 Son productos con una sostenibilidad estable y tienen una participación alta en el mercado, pero la industria tiende a estancarse.
       .col-sm-12.col-lg-3.justify-content-center.mx-0.px-2
-        .bg7.px-1.py-3.h-card.mb-cus
+        .bg7.px-1.py-3.h-card-3.mb-cus
           .row.justify-content-center.align-items-center.my-4
             .col-lg-6.d-none.d-lg-block
               img.h-card-img(src='@/assets/curso/temas/tema4/img12.svg')
