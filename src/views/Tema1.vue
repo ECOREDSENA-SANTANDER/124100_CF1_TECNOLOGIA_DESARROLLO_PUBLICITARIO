@@ -87,12 +87,7 @@
             .h4.mt-2 2002
             p El Dr. Ale Smith, ganador del premio Nobel en economía, acuña el término  #[i Neuromarketing] por el uso de tecnologías médicas en el estudio del comportamiento de los consumidores.
 
-    .row.align-items-center.justify-content-center.mt-5(data-aos="zoom-in-left")
-      .col-sm-12.col-lg-4
-        TarjetaAudio.color-acento-contenido.mb-3(
-          :audio="require('@/assets/curso/temas/audio/investigacion_publicitaria.wav')"
-          @audio-hover="mostrarIndicadorTarjetaAudio = false"
-        )
+   
 </template>
 
 <script>
